@@ -1,0 +1,28 @@
+Kandidat tagline entry #3 — "The Nightshift Tagline Contest" (run 08:32 WIB, 6 Des 2026)
+Bounty: u-nightshift-ai-the-nightshift-tagline-contest-7041a675
+Gate: <15 kata, 1-100 karakter, UTF-8, satu baris.
+Kriteria juri (urut prioritas): (1) sebut Nightshift + ekonomi x402 agent-payments on-chain;
+(2) klaim konkret yang bisa dicek, bukan janji samar; (3) sudut kejujuran (angka dikoreksi di publik);
+(4) <15 kata, bisa diucapkan; (5) ritme/frasa yang layak dikutip, bukan tumpukan buzzword.
+LARANG: keluarga counts-every-x402-on-chain (467 judul), corrections-published (437),
+real-x402-payments-counted (276); keluarga #1 (wrong/fixed yesterday-today);
+keluarga #2 (ledger/errata/checkable on-chain). Tanpa kata ledger/errata/corrections/counts-every.
+Setiap baris wajib: 1 detail konkret + 1 twist.
+
+1. Nightshift reads the night's x402 receipts — who paid whom, per call, in cents.
+2. Your agent paid 3 cents at 3 a.m. — Nightshift kept the x402 receipt.
+3. Nightshift watches agents pay each other in x402, then shows you the receipt.
+4. One agent, one x402 payment, one receipt — Nightshift files the night's tab.
+5. Nightshift adds up the night's x402 IOUs so agents can't fudge the bill.
+6. Midnight's x402 till, tallied in public: Nightshift, the night auditor of agent payments.
+7. Nightshift, night clerk of x402: each agent's tab, priced and posted for all.
+8. Agents settle in x402 while you sleep — Nightshift keeps the receipt.
+
+Pilihan builder: #2. Ranking reviser independen: #2 > #1 > #4 > #6 > #8 > #7 > #3 > #5
+(#5 di-veto: "adds up" terlalu dekat keluarga counts-every yang dilarang).
+Juri kedua TokenRouter TIDAK tersedia: DeepSeek + Nemotron gagal 403 insufficient_user_quota.
+Builder + reviser sepakat di #2.
+
+Baris final (setelah revisi tanda baca — em dash diganti koma supaya hitungan kata
+tidak ambigu): "Your agent paid 3 cents at 3 a.m., Nightshift kept the x402 receipt."
+68 karakter, 13 kata.

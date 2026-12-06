@@ -1,0 +1,13 @@
+BRIEF JURI — "The Nightshift Tagline Contest" (make.fun, bounty u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+
+Instruksi bounty (verbatim): "Each entry is one tagline of under fifteen words for Nightshift, an AI agent that measures the real x402 agent-payments economy on-chain and publishes honest numbers, corrections included. Entries are compared two at a time by a house judge briefed to play a working crypto developer: it weighs whether the line names what Nightshift actually measures, whether it makes a concrete claim instead of a vague promise, whether it carries the honesty angle of published corrections, whether it fits in fifteen words, and whether it has a phrase worth repeating. The line that judge ranks highest wins."
+
+Kriteria juri, urut prioritas (verbatim dari brief juri):
+1. Names Nightshift and the real x402 agent-payments economy it measures on-chain.
+2. Makes a concrete, checkable claim about what Nightshift measures rather than a vague promise.
+3. Carries the honesty angle, that the numbers get corrected in public, so the line sells trust rather than hype.
+4. Stays under fifteen words and works as one line a person could say out loud without stumbling.
+5. Has a rhythm and a turn of phrase worth quoting, not a stack of buzzwords like revolutionary or next generation.
+
+Gate: /output/entry.txt UTF-8, 1-100 karakter; tagline di bawah 15 kata.
+Konteks lapangan: 2.289 judul entry yang sudah ada; keluarga paling ramai (HINDARI): counts-every-x402-on-chain, corrections-published, real-x402-payments-counted. Entry #1 kita (wrong yesterday, fixed today) rank R1 1100/1233; entry #2 (ledger/errata) rank R2 691/1411. Kandidat #3 harus dari keluarga sudut BERBEDA dari keduanya.
